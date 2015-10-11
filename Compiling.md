@@ -13,8 +13,11 @@ AlephERP needs Qt translations files. That is because they will be used and pack
 Open config.pri file, and ensure that modules sections looks like this
 
 > ADVANCEDEDIT=Y
+
 > USEQSCINTILLA=Y
+
 > OPENRPTSUPPORT=Y
+
 > DEVTOOLS=Y
 
 No other modules are needed and are not on this repository.
