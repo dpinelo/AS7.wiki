@@ -21,3 +21,13 @@ Open config.pri file, and ensure that modules sections looks like this
 > DEVTOOLS=Y
 
 No other modules are needed and are not on this repository.
+
+# Compiling
+You can use QtCreator to compile (open alepherp.pro) or line command, with
+
+> qmake alepherp.pro
+> make
+
+Results will be placed on build folder inside your source root path.
+
+
