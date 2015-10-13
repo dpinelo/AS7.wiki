@@ -1,12 +1,14 @@
 Now it is time to test application. For this test we will connect to SQLite local database created by AlephERP.
 
-AlephERP is a desktop light weight client, that needs business logic. This logic will create Forms (with UI files), will provide behaviour to them (with code on Javascript) and also a ORM (with xml definitions for database table). 
+AlephERP is a desktop light weight client that needs business logic. This logic will create Forms (with UI files), will provide behaviour to them (with code on Javascript) and also an ORM (with xml definitions for database table). 
 
-All this logic are on AlephERP-MainModules repository. So first of all, clone repository
+All this logic are on AlephERP-MainModules repository. So first of all, clone modules repository
 
 > git clone https://github.com/dpinelo/AlephERP-MainModules.git
 
-We will import data from this repository to AlephERP database (for this test, SQLite). So, run AlephERP, previously compiled (follow [Compiling](https://github.com/dpinelo/AlephERP/wiki/Compiling).
+We will import data from this repository to AlephERP database (for this test, SQLite) later. 
+
+Now run AlephERP, previously compiled (follow [Compiling](https://github.com/dpinelo/AlephERP/wiki/Compiling).
 
 First, you will be asked to follow stylesheet for your application. It is only for look & feel.
 
