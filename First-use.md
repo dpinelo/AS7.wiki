@@ -15,3 +15,7 @@ After that, AlephERP data ask you to create your first server to connect.
 * Choose "SQLite" from Connection Driver on Connection Configuration Form. 
 * For database scheme use "public"
 * Use "alepherp" for system table prefix.
+
+Now, on login form, select Test server from "AlephERP Servers", and use User "admin". Leave empty password line edit.
+
+When you click connect, AlephERP informs you that database does not have its structure properly created, and it is going to create.
