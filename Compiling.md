@@ -28,6 +28,7 @@ No other modules are needed (they are not on this repository).
 You can use QtCreator to compile (open alepherp.pro) or line command, with
 
 > qmake alepherp.pro
+
 > make
 
 Results will be placed on build folder inside your source root path.
