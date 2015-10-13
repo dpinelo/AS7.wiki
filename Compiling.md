@@ -22,7 +22,7 @@ Open config.pri file, and ensure that modules sections looks like this
 
 > QTSCRIPTBINDING=Y
 
-No other modules are needed and are not on this repository.
+No other modules are needed (they are not on this repository).
 
 # Compiling
 You can use QtCreator to compile (open alepherp.pro) or line command, with
