@@ -1,7 +1,7 @@
 # You will need...
 AlephERP is a Qt application, so you will need Qt5 (version 5.4.2 is desired, but is compatible from 5.0).
 
-AlephERP repository does not include all libraries (all of them GPL or Apache Licenses includes in order to help you) that you will need to compile the application. You will also need to get libpng and libjpeg libraries, 
+AlephERP repository does not include all libraries (all of them GPL or Apache Licenses includes in order to help you) that you will need to compile the application. You will also need to get libpng and libjpeg libraries, and they have to be available on path for linker, because several libraries need them (they will make -lpng or -ljpeg).
 
 # Qt Script binding
 AlephERP provides a 3rd party library (thanks to [svalaskevicius](https://github.com/svalaskevicius/qtscriptgenerator) ) to get binding of Qt Api on Javascript engine. If you want these bindings (they are useful!), first you will need to generate all .cpp files created by qtscriptgenerator to define binding. So you will have to open "generator" project (inside 3rdparty/qtscriptgenerator/generator), compile and execute. It has to generate a lot of .cpp files on a directory called generated_cpp. If not, try to execute from path
