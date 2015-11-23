@@ -3,6 +3,9 @@ AlephERP is a Qt application, so you will need Qt5 (version 5.4.2 is desired, bu
 
 AlephERP repository includes all libraries (all of them GPL or Apache Licenses includes in order to help you) that you will need to compile the application.
 
+# Qt Script binding
+AlephERP provides a 3rd party library (thanks to [svalaskevicius](https://github.com/svalaskevicius/qtscriptgenerator) ) to get binding of Qt Api on Javascript engine. If you want these bindings (they are useful!), first you will need to generate all .cpp files created by qtscriptgenerator to define binding. So you will have to open "generator" project (inside 3rdparty/qtscriptgenerator/generator), compile and execute it using as working path this directory.
+
 # Configure your project path
 AlephERP needs Qt translations files. That is because they will be used and packed on resource files. If you are in Linux, and $ALEPHERPPATH is where AlephERP source paths are, and $QTDIR is where Qt binary files are, then you can do
 
